@@ -1,0 +1,7 @@
+echo "# Isotope-Decay" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Bush-rat/Isotope-Decay.git
+git push -u origin main
